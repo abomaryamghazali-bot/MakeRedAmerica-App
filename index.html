@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اپ Make Red America - تولید محتوای MAGA</title>
+  <style>
+    body { font-family: 'Tahoma', sans-serif; text-align: center; background: #c00; color: white; padding: 40px; direction: rtl; }
+    h1 { color: #ffd700; }
+    select, button { padding: 15px; font-size: 20px; margin: 10px; border: none; }
+    button { background: white; color: #c00; cursor: pointer; }
+    #output { font-size: 28px; margin-top: 30px; font-weight: bold; background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>اپ Make Red America</h1>
+  <p>محتوای میهن‌پرستانه قدرتمند برای حمایت از پرزیدنت ترامپ تولید کن!</p>
+  
+  <select id="theme">
+    <option value="freedom">آزادی</option>
+    <option value="family">ارزش‌های خانوادگی</option>
+    <option value="work">کار سخت</option>
+    <option value="america">آمریکا اول</option>
+    <option value="trump">ترامپ ۲۰۲۸</option>
+  </select>
+  
+  <button onclick="generateSlogan()">تولید شعار</button>
+  
+  <div id="output"></div>
+
+  <script>
+    function generateSlogan() {
+      const slogans = {
+        freedom: "آزادی یا مرگ! با ترامپ بایست تا آمریکا همیشه آزاد بماند! #MAGA",
+        family: "خانواده قوی = آمریکا قوی – ارزش‌های ما را با MAGA حفظ کن!",
+        work: "کارگران آمریکایی اول – هیچ کمک بیکاری، فقط کار سخت و ترامپ!",
+        america: "آمریکا اول، همیشه! باتلاق را تخلیه کن – رأی به ترامپ!",
+        trump: "ترامپ ۲۰۲۸: آمریکا را بزرگ‌تر از همیشه کن!"
+      };
+      const selected = document.getElementById("theme").value;
+      document.getElementById("output").innerHTML = slogans[selected] + "<br><br>#MakeRedAmerica #Trump2024 #AmericaFirst";
+    }
+  </script>
+</body>
+    </html>
